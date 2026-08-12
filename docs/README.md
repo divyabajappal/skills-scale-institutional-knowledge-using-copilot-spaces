@@ -2,6 +2,16 @@
 
 Welcome to the OctoAcme Project Management Documentation Hub. This folder contains comprehensive guides for running projects at OctoAcme, covering everything from initial concept through retrospectives and continuous improvement. Use this README as your entry point to find the right process guidance for each phase of work.
 
+## Project management summary
+
+OctoAcme runs projects with a structured, iterative lifecycle that moves work from initiation through planning, execution, release, and retrospective. Initiation focuses on validating the business need, aligning stakeholders, and defining measurable success criteria; planning breaks approved work into shippable increments with clear acceptance criteria, estimates, and a release plan. This approach ensures teams commit to outcomes rather than lengthy upfront designs.
+
+Day-to-day execution follows a consistent team rhythm: short daily standups to surface progress and blockers, weekly delivery syncs for cross-team coordination and risk review, and sprint demos to validate increments. Work is tracked on a project board (Backlog → Ready → In Progress → In Review → QA → Done) and small, CI-verified pull requests with acceptance criteria are required to keep velocity predictable and reviewable.
+
+Roles are explicit: Project Managers coordinate delivery, risks, and communications; Product Managers prioritize outcomes and measure success; developers implement and test; QA validates acceptance criteria. Clear role definitions and an updated risk register reduce single-person dependencies and improve handoffs across the lifecycle.
+
+Quality and release practices combine automated and manual safeguards — unit, integration, and smoke tests; CI security scans; manual QA where needed; and a deployment checklist with rollback plans and post-deploy verification. Regular retrospectives turn learnings into prioritized action items tracked in the backlog so the process continually improves.
+
 ## Overview
 
 OctoAcme follows a structured, iterative project management approach centered on:
